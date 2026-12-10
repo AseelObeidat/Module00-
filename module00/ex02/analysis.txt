@@ -1,0 +1,31 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The lease requires a notice period of three (3) months under Article 6.1.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: Yes.
+- Reason(s):
+  The rented home is located in Light City, which is listed as a high-demand rental area in the appendix to the Housing Code of the Galactic Union.
+
+- Article(s) of the Housing Code:
+  Article L-213 provides for a reduced notice period of one month when the home is located in a high-demand rental area.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: Today.
+- Estimated receipt by the landlord: To be confirmed.
+- Earliest possible departure: One month after the landlord receives the notice letter.
+- Compatible with the move in 5 weeks: Yes, provided the landlord receives the letter sufficiently early.
+- Explanation:
+
+  Under Article L-214, the notice period starts on the day the landlord receives the notice letter. Since the property is located in Light City, a high-demand rental area, the tenant is entitled to a one-month notice period under Article L-213, provided the reason is stated in the notice letter and supporting proof is provided.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says                                                            | Housing Code article that forbids it |
+|------------------------|-------------------------------------------------------------------------|--------------------------------------|
+| Article 4.1            | Requires rent payment exclusively by direct debit.                      | Article L-220 (a)                    |
+| Article 4.2            | Imposes a 10% penalty per week for late rent payment.                   | Article L-220 (b)                    |
+| Article 7.3            | Requires the tenant to use an insurance company chosen by the landlord. | Article L-220 (d)                    |
+| Article 7.5            | Completely prohibits keeping pets.                                      | Article L-220 (c)                    |

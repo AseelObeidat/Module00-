@@ -1,0 +1,77 @@
+MESSAGE 1
+- Tool used: GPT
+- Original prompt: 1. write me an email for my boss
+- Result: What would you like the email to be about? 
+For example: Requesting a day off
+
+Asking for a salary increase
+
+Explaining a problem at work
+
+Giving an update on your work
+
+Apologizing for something
+
+Requesting a meeting
+
+
+- Improved prompt: I am a project manager at Lumio, which the company contains 40 person. Our headquarters are moving from Light City to Magrathea in five weeks. Write a professional and formal email to my manager Marek asking about the exact moving date and time, what employees need to prepare, and which moving expenses will be covered by the company.
+- Result:
+Dear Mr. Marek,
+
+I hope you are doing well.
+
+As the relocation of Lumio's headquarters from Light City to Magrathea is scheduled to take place in approximately five weeks, I would appreciate some clarification regarding the moving arrangements so that we can ensure a smooth and well-organised transition for all 40 employees.
+
+Could you please confirm the exact moving date and time? Additionally, I would like to know what employees are expected to prepare in advance, including any packing requirements, documents, or equipment they should bring or arrange.
+
+Furthermore, could you clarify which moving-related expenses will be covered by the company? For example, will the company provide transportation, packing materials, and assistance with moving office equipment and personal belongings?
+
+Having these details in advance would help us coordinate the process effectively, communicate the necessary information to the team, and minimise any potential disruption to our work.
+
+Thank you for your time and assistance. I look forward to your clarification.
+
+Kind regards,
+
+Project Manager
+Lumio
+
+- What made the difference: In the general requests was a bit vague, and it wasn't clear what the specific topics was. However, the improved prompt it provided a professional email that followed the exact format and requirements I needed.    
+
+
+
+MESSAGE 2
+- Tool used: GPT
+- Original prompt: 2. Dinner idea
+- Result:
+Creamy garlic chicken pasta A delicious, easy dinner with chicken, garlic, cream, Parmesan, and pasta. Ready in about 25 minutes.
+
+Chicken shawarma bowls Seasoned chicken, rice, fresh salad, pickles, and garlic sauce.
+
+Baked salmon and potatoes A healthy, satisfying meal with lemon and herbs.
+
+- Improved prompt:
+I live with my partner and two children aged 9 and 6.We are preparing to move house, so I need a quick, easy and affordable dinner for four people.
+Suggest a family-friendly meal that takes no more than 20 minutes to prepare.
+
+- Result:
+I recommend making cheesy chicken wraps, an easy, affordable, and family-friendly dinner for four people that takes approximately 15–20 minutes to prepare. You will need four tortilla wraps, 300 grams of chicken breast, one cup of grated cheese, one tomato, half a cucumber, two tablespoons of mayonnaise or yogurt, a little cooking oil, salt, and mild paprika. First, cut the chicken into small pieces and season it with salt and paprika. Heat the oil in a frying pan and cook the chicken for 8–10 minutes until fully cooked. Next, add the mayonnaise or yogurt and mix well. Place the chicken inside the tortilla wraps, add the grated cheese and chopped tomato, then fold the wraps and heat them in the pan for 1–2 minutes on each side until the cheese melts. Finally, serve with fresh cucumber slices. This meal requires minimal kitchen equipment, uses simple ingredients, is delicious for both adults and children, and makes an excellent dinner while preparing to move house.
+
+- What made the difference: The general response with 3 random dinner meals. The improved prompt addressing the specific meals requested and the preparation methods.
+
+
+
+
+MESSAGE 3
+- Tool used: GPT
+- Original prompt: explain pensions
+- Result: A pension is money you receive after you retire from working. Think of it as money saved during your working years to help you live when you stop working.
+
+
+- Improved prompt: Explain what the pensions is in brief and specific paragraph with 2000 char limit. What the exact age of the pensions. Use an easy example, explain how people receive money after retirement.
+
+- Result: A pension is a regular payment that people receive after they retire from work. It is designed to provide financial support when they are no longer earning a salary. During their working years, employees usually contribute a percentage of their salary to a pension fund, and sometimes their employer contributes as well. This money is collected and managed until the employee reaches retirement age. The retirement age depends on the country and its pension rules. For example, in Jordan, the standard retirement age under Social Security is generally 60 for men and 55 for women, subject to eligibility requirements and applicable regulations. Once a person retires and qualifies for a pension, they receive money regularly, usually every month, from the Social Security Corporation or their pension provider. For example, imagine someone works for 30 years and contributes money from their salary every month. When they reach retirement age and meet the required conditions, they stop working and begin receiving a monthly pension. If their approved pension is 500 Jordanian dinars per month, they receive that amount each month to help pay for food, housing, bills, and other living expenses. In simple terms, a pension is money people receive after retirement to help them live comfortably without depending entirely on a salary.
+
+Note: Retirement ages and eligibility rules can vary depending on the country, contribution history, and pension scheme.
+
+- What made the difference: The response of the general prompt was unclear. The response of the improved prompt was well-organized, adhered to the necessary explanations and rules with supporting examples.  
