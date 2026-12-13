@@ -1,0 +1,158 @@
+HOUSEHOLD BUDGET ANALYSIS – MOVE FROM LIGHT CITY TO MAGRATHEA
+================================================================
+
+Basis and method
+All outgoing transactions in the supplied statement data are included once in the category totals.
+Salary transfers are treated as incoming income and excluded. Outgoing amounts are shown as positive
+values. Duplicate-looking debits remain included pending verification.
+
+1. SPENDING BY CATEGORY
+
++----------------------------+--------------+--------------+------------+-----------+
+| Category                   | 3 months ago | 2 months ago | Last month | Total     |
++============================+==============+==============+============+===========+
+| Education and children     |         0.00 |         0.00 |     197.60 |    197.60 |
++----------------------------+--------------+--------------+------------+-----------+
+| Fitness                    |        45.00 |        45.00 |      45.00 |    135.00 |
++----------------------------+--------------+--------------+------------+-----------+
+| Food and groceries         |       570.95 |       847.60 |     578.60 |  1,997.15 |
++----------------------------+--------------+--------------+------------+-----------+
+| Health                     |        23.80 |         0.00 |      15.40 |     39.20 |
++----------------------------+--------------+--------------+------------+-----------+
+| Housing (rent)             |     2,050.00 |     2,050.00 |   2,050.00 |  6,150.00 |
++----------------------------+--------------+--------------+------------+-----------+
+| Insurance                  |       134.00 |       134.00 |     134.00 |    402.00 |
++----------------------------+--------------+--------------+------------+-----------+
+| Leisure and entertainment  |       232.00 |       342.90 |      72.00 |    646.90 |
++----------------------------+--------------+--------------+------------+-----------+
+| Moving expenses            |         0.00 |         0.00 |      54.90 |     54.90 |
++----------------------------+--------------+--------------+------------+-----------+
+| Subscriptions              |        35.97 |        35.97 |      68.96 |    140.90 |
++----------------------------+--------------+--------------+------------+-----------+
+| Telecommunications         |        85.00 |        85.00 |      85.00 |    255.00 |
++----------------------------+--------------+--------------+------------+-----------+
+| Transport                  |       224.40 |       268.80 |     224.40 |    717.60 |
++----------------------------+--------------+--------------+------------+-----------+
+| Utilities (electricity)    |        95.40 |       102.10 |      88.60 |    286.10 |
++----------------------------+--------------+--------------+------------+-----------+
+| Total                      |     3,496.52 |     3,911.37 |   3,614.46 | 11,022.35 |
++----------------------------+--------------+--------------+------------+-----------+
+
+Reconciliation: total outgoing transactions = €11,022.35 across three months; monthly totals are 3
+months ago: €3,496.52, 2 months ago: €3,911.37, last month: €3,614.46.
+Number of outgoing transactions included: 71. Incoming salary transactions excluded: 6.
+
+2. ANOMALIES
+
++----------------------+----------------------------+------------+----------------------------------------------+
+| Date                 | Label                      | Amount (€) | Problem                                      |
++======================+============================+============+==============================================+
+| 3 months ago, day 12 | DD STREAMGALAXY            |      12.99 | Two identical charges on the same date.      |
+|                      |                            |            | Potential duplicate subscription billing;    |
+|                      |                            |            | verify whether two accounts or one           |
+|                      |                            |            | accidental duplicate.                        |
++----------------------+----------------------------+------------+----------------------------------------------+
+| 2 months ago, day 12 | DD STREAMGALAXY            |      12.99 | Two identical charges on the same date       |
+|                      |                            |            | again, suggesting a repeated duplicate-      |
+|                      |                            |            | billing pattern; verify with the provider.   |
++----------------------+----------------------------+------------+----------------------------------------------+
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET  |     132.40 | Two identical supermarket card charges on    |
+|                      |                            |            | the same date. They may be separate          |
+|                      |                            |            | purchases, but the exact match warrants      |
+|                      |                            |            | checking receipts and bank details.          |
++----------------------+----------------------------+------------+----------------------------------------------+
+| last month, day 12   | DD STREAMGALAXY            |      15.99 | A second StreamGalaxy debit of €12.99 also   |
+|                      |                            |            | appears on the same date. The €15.99 charge  |
+|                      |                            |            | differs, so verify whether this is a price   |
+|                      |                            |            | change, add-on, or separate subscription.    |
++----------------------+----------------------------+------------+----------------------------------------------+
+
+These are potential duplicates or unusual repeated charges, not confirmed fraud. They remain in the
+spending totals above until the account holder verifies them.
+
+3. SAVINGS
+
++------------------------------------+----------------------------------------------+--------------+
+| Saving                             | Calculation                                  | Gain over a  |
+|                                    |                                              | year (€)     |
++====================================+==============================================+==============+
+| Reduce grocery spending by 10%     | Average groceries €665.72/month × 10% × 12   |       798.86 |
++------------------------------------+----------------------------------------------+--------------+
+| Cancel the Light City fitness club | €45.00/month × 12; recurring charge observed |       540.00 |
+| after moving                       | in all three months                          |              |
++------------------------------------+----------------------------------------------+--------------+
+| Resolve possible duplicate         | If one of the repeated €12.99 charges is     |       155.88 |
+| StreamGalaxy billing               | confirmed duplicate: €12.99/month × 12       |              |
++------------------------------------+----------------------------------------------+--------------+
+
+Savings notes:
+- Grocery reduction is a target of 10% of the observed three-month average, not a guaranteed saving.
+- The fitness club saving assumes the Light City-specific membership is cancelled after the move.
+- The StreamGalaxy saving is conditional: count it only if the provider confirms one €12.99 charge
+  is duplicate and refunds/cancels it. Do not count it as certain until verified.
+- The annual figures are independent and do not overlap.
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
++-----------------------------------+--------------+---------------------------------------------------------+
+| Item                              | Monthly      | Comment                                                 |
+|                                   | amount (€)   |                                                         |
++===================================+==============+=========================================================+
+| Rent                              |     1,650.00 | New rent; charges included.                             |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Food and groceries                |       665.72 | Three-month average of Hyperion Supermarket and Light   |
+|                                   |              | City Market; assumed to continue at similar level.      |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Utilities (electricity)           |        95.37 | Average of three electricity debits; retained as a      |
+|                                   |              | separate bill because the CSV does not confirm it is    |
+|                                   |              | included in rent.                                       |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Insurance                         |       134.00 | Average monthly total of home, contents and spacecar    |
+|                                   |              | insurance.                                              |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Telecommunications                |        85.00 | Broadband and Plan X2 retained; no evidence they are    |
+|                                   |              | Light City-specific.                                    |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Subscriptions                     |        52.97 | One StreamGalaxy charge, Babel Music and Galactic       |
+|                                   |              | Prime; Galactic Prime is included provisionally because |
+|                                   |              | it appears once only.                                   |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Transport (fuel)                  |        83.20 | Average fuel spending retained; Light City parking and  |
+|                                   |              | transport passes removed.                               |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Health                            |        13.07 | Three-month average of pharmacy spending.               |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Education and children (canteen)  |       110.00 | Provisional estimate based on one observed monthly      |
+|                                   |              | canteen debit; school supplies excluded as one-         |
+|                                   |              | off/irregular.                                          |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Leisure and entertainment         |       135.63 | Average of observed cinema, restaurant, water park and  |
+|                                   |              | bookshop spending; holiday club excluded as             |
+|                                   |              | exceptional.                                            |
++-----------------------------------+--------------+---------------------------------------------------------+
+| Total                             |     3,024.95 | Estimated monthly household spending                    |
++-----------------------------------+--------------+---------------------------------------------------------+
+
+Budget assumptions and comparison:
+- Old rent of €2,050 is replaced with €1,650, reducing rent by €400 per month.
+- Light City residence parking (€60/month), Light City transport passes (€96/month), and the Light
+  City fitness club (€45/month) are removed. Fuel remains because it is not explicitly tied to Light
+  City.
+- Electricity is retained as a separate recurring expense because the statement shows a distinct
+  electricity debit and the data does not confirm that the new rent's included charges cover
+  electricity. If electricity is included in the €1,650 rent, remove this line to avoid double-
+  counting.
+- General broadband, phone, insurance and subscriptions are retained. Galactic Prime appears only
+  once, so its monthly amount is provisional rather than confirmed recurring.
+- School canteen is provisionally budgeted at the single observed amount (€110); school supplies
+  (€87.60) and moving boxes (€54.90) are excluded as irregular/one-off. The holiday club (€240) is
+  also excluded from the regular budget.
+- Leisure is estimated using the average of observed cinema, restaurant, water park and bookshop
+  transactions, excluding the one-off holiday club. Actual future leisure spending may vary.
+- Food and groceries, fuel, health and insurance are based on the three-month observed averages. No
+  Magrathea-specific prices have been invented.
+
+5. CHART
+
+chart.png shows the total spending breakdown by category across all three months. Incoming salary
+transfers are excluded; duplicate-looking expenses are included pending verification.
