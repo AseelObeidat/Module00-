@@ -1,0 +1,31 @@
+MISTAKE 1
+- What the AI says:
+  The AI claims that the Young Traveller Grant is available to all private-sector employees under 35.
+
+- What the portal says (section §2):
+  The official portal states that the grant is for young people under 30 who are in an apprenticeship or vocational training. Applicants must be enrolled in a training centre or have an ongoing apprenticeship contract.
+
+- How I found out:
+  I compared the eligibility conditions in the AI's answer with section §2 of the official portal. The age limit and the required training or apprenticeship status contradict the AI's claim.
+
+
+MISTAKE 2
+- What the AI says:
+  The AI claims that families with two dependent children can claim the Large Family Bonus.
+
+- What the portal says (section §3):
+  The official portal states that the benefit is for families with at least 3 dependent children, with the youngest child under 2 years old or expected. The move must also take place within the specified period, and income conditions apply.
+
+- How I found out:
+  I checked the eligibility requirements in section §3 of the official portal. The household in the assignment has only two children aged 9 and 6, so it does not meet the minimum requirement of three dependent children or the youngest-child age condition.
+
+
+MISTAKE 3
+- What the AI says:
+  The AI claims that a Family Mobility tax credit exists, covering 25% of moving costs up to €2,000, and that it can be claimed using box 7MF on the galactic tax return.
+
+- What the portal says (section §5):
+  The official portal describes a Moving Costs Deduction, not a Family Mobility tax credit. Employees who move because their workplace changes may deduct actual moving expenses instead of the standard 10% allowance, provided they keep their receipts. The portal also states: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+- How I found out:
+  I checked the official portal's moving benefits sections, especially section §5. I could not find any mention of a 25% tax credit, a €2,000 cap, or box 7MF. The portal confirms that the available tax-related benefit is the actual moving costs deduction, not the tax credit described by the AI.

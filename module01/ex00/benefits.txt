@@ -1,0 +1,28 @@
+
++------------------------+------------------------+--------------------------------------------------+---------+
+| Benefit                | Organization           | Main conditions                                  | Portal  |
+|                        |                        |                                                  | section |
++========================+========================+==================================================+=========+
+| Work Mobility Pass     | Galactic Housing Fund  | The applicant must work for a private company    | §1      |
+|                        |                        | with at least 10 employees and move for work     |         |
+|                        |                        | reasons. The new home must be on another planet  |         |
+|                        |                        | or more than 70 km away. The application must be |         |
+|                        |                        | submitted before paying any moving costs.        |         |
++------------------------+------------------------+--------------------------------------------------+---------+
+| Towel Grant            | Galactic Mobility      | The household must move its main residence to    | §4      |
+| (interplanetary        | Office                 | another planet, have an annual household income  |         |
+| settling-in grant)     |                        | below €60,000, and apply within 3 months of      |         |
+|                        |                        | moving in. Income eligibility must be confirmed. |         |
++------------------------+------------------------+--------------------------------------------------+---------+
+| Moving costs deduction | Galactic Tax           | Employees who move because their workplace       | §5      |
+|                        | Administration         | changes can deduct actual moving expenses        |         |
+|                        |                        | instead of the standard 10% allowance. Receipts  |         |
+|                        |                        | must be kept. This option is worthwhile only if  |         |
+|                        |                        | actual expenses exceed the 10% allowance.        |         |
++------------------------+------------------------+--------------------------------------------------+---------+
+| Employer contribution  | Employer               | Employees affected by a relocation or transfer   | §6      |
+|                        |                        | of headquarters may receive help with moving     |         |
+|                        |                        | costs, depending on the applicable company or    |         |
+|                        |                        | collective agreement. The employee should check  |         |
+|                        |                        | with the HR department.                          |         |
++------------------------+------------------------+--------------------------------------------------+---------+
