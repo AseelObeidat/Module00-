@@ -1,0 +1,25 @@
++----------------------------------------------------+-------------------------+--------------------------+
+| Action                                             | Owner                   | Deadline                 |
++====================================================+=========================+==========================+
+| Send matt brass 3D renders for the 3 lamps to the  | Sofia Reyes             | Within 3 days            |
+| client.                                            |                         |                          |
++----------------------------------------------------+-------------------------+--------------------------+
+| Produce 3 matt brass prototypes.                   | Thomas Petit            | In 9 days                |
++----------------------------------------------------+-------------------------+--------------------------+
+| Update the AUBE packaging files with the client's  | Sofia Reyes             | Deadline unclear – needs |
+| new logo and clarify the approval process before   |                         | confirmation             |
+| printing.                                          |                         |                          |
++----------------------------------------------------+-------------------------+--------------------------+
+| Confirm the final quantity (1,500 or 1,800 units)  | You (Project Manager)   | Within 4 days            |
+| with the client.                                   |                         |                          |
++----------------------------------------------------+-------------------------+--------------------------+
+| Confirm the exact number of glass globes with      | You (Project Manager) / | Within 4 days            |
+| logistics to secure the transport booking.         | Aiko Nguyen             |                          |
++----------------------------------------------------+-------------------------+--------------------------+
+| Arrange a call with Helena Brandt and reassure her | You (Project Manager)   | Within the next few days |
+| about the project status and final quantities.     |                         |                          |
++----------------------------------------------------+-------------------------+--------------------------+
+| Prepare and send a short AUBE project status       | You (Project Manager)   | Before the management    |
+| update covering progress, risks and                |                         | committee in 3 days at   |
+| recommendations.                                   |                         | 9:00 AM                  |
++----------------------------------------------------+-------------------------+--------------------------+
